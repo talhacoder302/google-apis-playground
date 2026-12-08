@@ -1,0 +1,24 @@
+{
+  "name": "auth-backend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Express API for Google sign-in (OAuth 2.0) in the playground",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "connect-mongo": "^6.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-session": "^1.19.0",
+    "google-auth-library": "^11.4.0",
+    "mongoose": "^9.13.2"
+  }
+}
